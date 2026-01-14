@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+  <title>Assignment Four </title>
+</head>
+<body>
+
+  <div id="productCard">
+    <div class="closeIcon" onclick="hideCard();">X</div>
+    <div id="productCardLeft">
+    </div>
+    <div id="productCardRight">
+    </div>
+  </div>
+  <div id="cartPanel">
+  </div>
+
+  <div id="logo">
+    <img src="assets/images/logo.png" alt="logo">
+  </div>
+  <div id="social">
+    <img src="assets/images/dragonbit-64.png" alt="dragonbit" class="socialIcon">
+    <img src="assets/images/linkedin-64.png" alt="linkedIn" class="socialIcon">
+    <img src="assets/images/twitter-64.png" alt="twitter" class="socialIcon">
+  </div>
+  <div id="hamburger" onclick="toggleMenu();">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+  <div id="cartIcon" onclick="showCart();">
+    <span id="cartCounter">0</span>
+    <img src="assets/images/cart.png" alt="Your Cart">
+  </div>
+  <nav class="limelightRegular">
+    <a href="#" title="home" onclick="closeNav();">home</a>
+    <a href="#about" title="about" onclick="closeNav();">about</a>
+    <a href="#skills" title="skills" onclick="closeNav();">skills</a>
+    <a href="#gallery" title="gallery" onclick="closeNav();">gallery</a>
+    <a href="#projects" title="projects" onclick="closeNav();">projects</a>
+    <a href="#contact" title="contact" onclick="closeNav();">contact</a>
+  </nav>
+
+  <div id="grid">
+    <header>
+      <h1 class="lobsterRegular">
+        Turn Heads. Ride Bold.
+      </h1>
+    </header>
+    <div id="about">
+      <h1 class="lobsterRegular">Style in Every Ride.</h1>
+      <div>
+        <img class="bioPic" src="assets/images/bioPic1.png" alt="Bio Picture">
+        <img class="bioPic" src="assets/images/bioPic2.png" alt="Bio Picture">
+      </div>
+      <p>It represents the perfect balance between modern design and smooth performance</p>
+      <p>bringing personality and confidence to every ride.</p>
+    </div>
+    <div id="skills">
+      
+      <img src="assets/images/record2.png" alt="record image 2" class="record">
+      <img src="assets/images/record3.png" alt="record image 3" class="record">
+      <img src="assets/images/record4.png" alt="record image 4" class="record">
+      
+    </div>
+    <div id="products"></div>
+    <div id="projects">
+      <div>
+        <img class="projectImage" src="assets/images/u9759457987_banner_for_a_scooter_website_--ar_169_--v_7_557b5dd5-bc2e-4440-9540-477e2382a37e.png" alt="project image">
+        <h1>E-Scooter:</h1>
+        <p>you don’t just move</p>
+        <p>you make a statement.</p>
+      </div>
+      <div>
+        <img class="projectImage" src="assets/images/u9759457987_banner_for_a_scooter_website_--ar_169_--v_7_44efafed-a05e-4477-912a-ef7bb1009dc3.png" alt="project image">
+        <h1>Hybrid Scooter:</h1>
+        <p>you don’t just move</p>
+        <p>you make a statement</p>
+      </div>
+      <div>
+        <img class="projectImage" src="assets/images/u9759457987_banner_for_a_scooter_website_--ar_169_--v_7_15c43451-6cf3-46d1-9101-7aec0eec2c37.png" alt="project image">
+        <h1>New Scooter:</h1>
+        <p>you don’t just mov</p>
+        <p>you make a statement</p>
+      </div>
+    </div>
+    <div id="contact">
+      <h1 class="lobsterRegular">Get in Touch</h1>
+  <p>want to connect? Fill out the form below and I’ll get back to you!</p>
+  <form id="contactForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+    </div>
+    <footer>
+      <p>&copy; 2025 Ashenafi , all rights are not  reserved for this</p>
+    </footer>
+  </div>
+  
+  <script src="js/jquery.js"></script>
+  <script src="js/Item.js"></script>
+  <script src="js/Cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
